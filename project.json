@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 2,
+  "stage": "Toolkit",
+  "products": [
+    {
+      "name": "Streamlit dashboard components",
+      "type": "Toolkit",
+      "environment": "Resource",
+      "url": "https://github.com/ParisAParker/streamlit-dashboards/blob/main/README.md",
+      "note": "Reusable components and event instrumentation."
+    },
+    {
+      "name": "Example Streamlit dashboard",
+      "type": "Dashboard",
+      "environment": "Local",
+      "url": null,
+      "note": "Run streamlit run examples/app.py after local installation."
+    }
+  ]
+}
